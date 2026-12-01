@@ -16,6 +16,7 @@ My research interests lie in **vision-language models, multimodal large language
 I welcome research collaborations. Please feel free to contact me by email if you are interested in discussing potential opportunities.
 
 ## News
+- **[2026.12]** Our paper **CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection** has been accepted for publication in **Neurocomputing**.
 - **[2026.09]** Our paper [**MoCaf-Mamba**](https://papers.miccai.org/miccai-2026/0665-Paper3091.html) was published at **MICCAI 2026**.
 - **[2026.09]** Attended **ECCV 2026** in Malmö, Sweden, engaging with research on world models and visual representation learning.
 - **[2026.06]** Our paper [**SurgCoT**](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_SurgCoT_Advancing_Spatiotemporal_Reasoning_in_Surgical_Videos_through_a_Chain-of-Thought_CVPR_2026_paper.pdf) was published at **CVPR 2026**.
