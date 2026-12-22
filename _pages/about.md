@@ -16,6 +16,8 @@ My research interests lie in **vision-language models, multimodal large language
 I welcome research collaborations. Please feel free to contact me by email if you are interested in discussing potential opportunities.
 
 ## News
+- **[2026.12]** Invited to serve as a reviewer for **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**.
+- **[2026.12]** Invited to serve as a reviewer for **IEEE Transactions on Multimedia (TMM)**.
 - **[2026.12]** Our paper **CMRC** has been accepted for publication in **Neurocomputing**.
 - **[2026.09]** Our paper [**MoCaf-Mamba**](https://papers.miccai.org/miccai-2026/0665-Paper3091.html) was published at **MICCAI 2026**.
 - **[2026.09]** Attended **ECCV 2026** in Malmö, Sweden, engaging with research on world models and visual representation learning.
