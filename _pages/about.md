@@ -22,6 +22,7 @@ I welcome research collaborations. Please feel free to contact me by email if yo
 - **[2026.12]** Our paper **CMRC** has been accepted for publication in **Neurocomputing**.
 - **[2026.11]** Invited to serve as a reviewer for **IEEE Transactions on Multimedia (TMM)**.
 - **[2026.10]** Serving as a reviewer for **ICLR 2027**.
+- **[2026.10]** Serving as a reviewer for **ACL Rolling Review (ARR), October 2026**.
 - **[2026.09]** Our paper [**MoCaf-Mamba**](https://papers.miccai.org/miccai-2026/0665-Paper3091.html) was published at **MICCAI 2026**.
 - **[2026.09]** Attended **ECCV 2026** in Malmö, Sweden, engaging with research on world models and visual representation learning.
 - **[2026.08]** Serving as a reviewer for **AAAI 2027**.
