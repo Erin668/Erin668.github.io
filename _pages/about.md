@@ -16,15 +16,25 @@ My research interests lie in **vision-language models, multimodal large language
 I welcome research collaborations. Please feel free to contact me by email if you are interested in discussing potential opportunities.
 
 ## News
+- **[2026.12]** Invited to serve as a reviewer for **ACM Multimedia (ACM MM) 2027**.
+- **[2026.12]** Serving as a reviewer for **CVPR 2027**.
 - **[2026.12]** Invited to serve as a reviewer for **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**.
-- **[2026.12]** Invited to serve as a reviewer for **IEEE Transactions on Multimedia (TMM)**.
 - **[2026.12]** Our paper **CMRC** has been accepted for publication in **Neurocomputing**.
+- **[2026.11]** Invited to serve as a reviewer for **IEEE Transactions on Multimedia (TMM)**.
+- **[2026.10]** Serving as a reviewer for **ICLR 2027**.
 - **[2026.09]** Our paper [**MoCaf-Mamba**](https://papers.miccai.org/miccai-2026/0665-Paper3091.html) was published at **MICCAI 2026**.
 - **[2026.09]** Attended **ECCV 2026** in Malmö, Sweden, engaging with research on world models and visual representation learning.
+- **[2026.08]** Serving as a reviewer for **AAAI 2027**.
+- **[2026.08]** Invited to serve as an Area Chair for the **Agentic AI for Medicine Workshop (AgenticMed), MICCAI 2026**.
+- **[2026.07]** Invited to serve as a reviewer for the **SafeSurg Workshop, MICCAI 2026**.
+- **[2026.07]** Invited to serve as a reviewer for **PRCV 2026**.
 - **[2026.06]** Our paper [**SurgCoT**](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_SurgCoT_Advancing_Spatiotemporal_Reasoning_in_Surgical_Videos_through_a_Chain-of-Thought_CVPR_2026_paper.pdf) was published at **CVPR 2026**.
 - **[2026.06]** Our paper [**X-PCR**](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_X-PCR_A_Benchmark_for_Cross-modality_Progressive_Clinical_Reasoning_in_Ophthalmic_CVPR_2026_paper.pdf) was published at **CVPR 2026**.
 - **[2026.06]** Attended **CVPR 2026** in Denver, USA, presenting our research on surgical video reasoning and multimodal ophthalmic diagnosis.
+- **[2026.05]** Serving as a reviewer for **NeurIPS 2026**.
 - **[2026.05]** Our paper [**M-MambaS**](https://doi.org/10.1016/j.patcog.2026.113923) was published in **Pattern Recognition**.
+- **[2026.02]** Invited to serve as a Program Committee Member for **ACM Multimedia (ACM MM) 2026**.
+- **[2025.05]** Invited to serve as an emergency reviewer for **ACM Multimedia (ACM MM) 2025**.
 - **[2025.04]** Our paper [**S³-Mamba**](https://doi.org/10.1609/aaai.v39i7.32824) was published at **AAAI 2025**.
 - **[2025.02]** Attended **AAAI 2025** in Philadelphia, USA, presenting our work on small lesion segmentation.
 - **[2024.05]** Our paper [**PointFaceFormer**](https://doi.org/10.1109/FG59268.2024.10581966) was published at **FG 2024**.
